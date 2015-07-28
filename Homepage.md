@@ -1,0 +1,3 @@
+The **I'm Bored homepage** shows the [[I'm Bored logo]] image. It links to the [[I'm Bored form page]].
+# External links
+[I'm Bored homepage](http://127.0.0.1:5000/example), if you're hosting it...
